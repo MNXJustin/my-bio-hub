@@ -298,7 +298,6 @@ body {
 .badge-verified { background: var(--verified-blue); border-color: var(--verified-blue); }
 .badge-verified:hover { box-shadow: 0 6px 18px rgba(47, 143, 255, 0.5); }
 
-/* Tooltip styles */
 .badge[title]::after {
     content: attr(title);
     position: absolute;
@@ -620,7 +619,7 @@ body {
     pointer-events: none;
 }
 
-/* Animations */
+
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(15px); }
     to { opacity: 1; transform: translateY(0); }
@@ -687,7 +686,7 @@ body {
     50% { transform: translate(35px, -25px) scale(1.08); }
 }
 
-/* Reduced motion preferences */
+
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
